@@ -10,10 +10,12 @@ Its necesary install nodejs
 
 ## Install
 Run:
+
 `npm install`
 
 ## After installed the npms
 Run this commands in terminal for see the demo in the browser:
+
 `gulp; gulp serve`
 
 ## Options
