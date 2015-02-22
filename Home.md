@@ -12,6 +12,10 @@ Its necesary install nodejs
 Run:
 `npm install`
 
+## After installed the npms
+Run this commands in terminal for see the demo in the browser:
+`gulp; gulp serve`
+
 ## Options
 Exists this options by default currently:
 
@@ -37,7 +41,7 @@ You can see the task in the gulpfile.js in the root directory:
         pathAllModulesStylus: SRC_PATH + "stylus/modules/all/",
     });
 
-## Functionalities
+
 Here the list of bemjast command
 
 * Generate a global block
